@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Validación de Cédula (Módulo 10)</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+  <main class="card">
+    <h1>Validación de Cédula</h1>
+    <p>Servicio Web simple para validar cédulas dominicanas usando el algoritmo de módulo 10.</p>
+
+    <label for="cedula-input">Cédula (con o sin guiones)</label>
+    <input
+      id="cedula-input"
+      type="text"
+      placeholder="Ejemplo: 001-13918205"
+      autocomplete="off"
+    />
+
+    <button id="validar-btn">Validar cédula</button>
+
+    <div id="status" class="status"></div>
+
+    <div class="footer">
+      Endpoint usado: <code>POST /validar-cedula</code><br />
+      Cuerpo: <code>{"cedula": "00113918205"}</code>
+    </div>
+  </main>
+
+  <script src="/js/main.js"></script>
+</body>
+</html>
+
+
